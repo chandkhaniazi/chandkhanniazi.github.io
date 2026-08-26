@@ -16,8 +16,6 @@
       a: "Yes — there is a full set of female programs, including Body Sculpting Coaching and the Flat to Fit Body Program.<br><a href='programs-female.html'>See female programs →</a>" },
     { q: "Can teenagers enroll?",
       a: "Yes. The Student plan is designed for students and beginners, and the installment option makes starting easier. There is also a Height Growth Program for teenagers." },
-    { q: "What is the consultation?",
-      a: "A 30-minute, appointment-based consultation for <b>2,000 PKR</b>. If you enroll afterwards, the fee is adjusted into your coaching plan. All personal case questions are answered here.<br><a href='" + WA + "?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20book%20a%20consultation.' target='_blank' rel='noopener'>Book on WhatsApp →</a>" },
     { q: "Payment method?",
       a: "JazzCash: <b>0308-2623522</b> — Account title: Muhammad Chand Ul Hameed Khan. After paying, send the screenshot on WhatsApp to confirm your enrollment." }
   ];
@@ -39,7 +37,7 @@
   close.setAttribute("aria-label", "Close");
   head.appendChild(close);
   var body = el("div", "fb-body");
-  var note = el("div", "fb-note", "Personal case questions are answered in consultation only.");
+  var note = el("div", "fb-note", "Personal case questions are answered on WhatsApp.");
   panel.appendChild(head); panel.appendChild(body); panel.appendChild(note);
 
   var chips = el("div", "fb-chips");

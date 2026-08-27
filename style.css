@@ -422,3 +422,4 @@ p{ margin:0 0 1em; }
 /* ---------- Ambient stars/moon on inner page heads ---------- */
 .pagehead-amb{ position:relative; overflow:hidden; }
 .pagehead-amb .moonwrap{ top:-210px; right:-160px; width:420px; height:420px; }
+
